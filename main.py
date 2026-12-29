@@ -7,7 +7,7 @@ every word has to earn its place. The choices packed into that line:
 
 * The brown-butter trick comes first, because it is the whole point of
   this entry: 2 tablespoons of butter, cooked just until the milk solids
-  toast and smell nutty, gives a plain pancake a deep, hazelnut-like
+  toast to amber and smell nutty, gives a plain pancake a deep, hazelnut-like
   flavour for almost no extra effort. It replaces the usual melted
   butter/oil in the batter, so it adds flavour without adding an
   ingredient — ideal when characters are scarce.
